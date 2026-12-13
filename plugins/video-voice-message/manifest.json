@@ -5,7 +5,7 @@
     "description": "Convert any video or audio file into a real Discord voice message natively on Android, with a liquid-glass audio preview before sending.",
     "author": "Li Fawaz",
     "icon": "MicrophoneIcon",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"
