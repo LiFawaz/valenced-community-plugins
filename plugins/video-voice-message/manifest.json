@@ -1,0 +1,24 @@
+{
+    "format": 1,
+    "id": "com.lifawaz.videovoicemessage",
+    "name": "Video Voice Message",
+    "description": "Convert any video or audio file into a real Discord voice message natively on Android, with a liquid-glass audio preview before sending.",
+    "author": "Li Fawaz",
+    "icon": "MicrophoneIcon",
+    "version": "1.0.0",
+    "dependencies": {
+        "valenced.api": {
+            "version": ">=1 <2"
+        },
+        "discord": {
+            "version": "*"
+        }
+    },
+    "dist": {
+        "script": "index.js",
+        "android": {
+            "path": "plugin.jar",
+            "class": "com.lifawaz.videovoicemessage.VideoVoicePlugin"
+        }
+    }
+}
